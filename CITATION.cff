@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "wargame-analytics: Open wargaming analytics sandbox: Lanchester and stochastic combat models, Monte Carlo campaign analysis, ML surrogates and global sensitivity analysis"
+authors:
+  - family-names: Vittorio
+    given-names: Michele
+    affiliation: "Center for Analytics, University of New Haven"
+version: 0.1.0
+date-released: "2026-12-01"
+license: MIT
+repository-code: "https://github.com/micvittorio-unh/wargame-analytics"
+keywords: ["wargaming", "operations-research", "monte-carlo", "lanchester", "sensitivity-analysis", "surrogate-model", "defense-analysis", "education"]
