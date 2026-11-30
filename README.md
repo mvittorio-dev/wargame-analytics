@@ -56,11 +56,11 @@ This is an **educational and analytical** toolkit built on textbook, unclassifie
 
 ## References
 
-- Lanchester, F. W. (1916). *Aircraft in Warfare: The Dawn of the Fourth Arm*. Constable and Company.
-- Hughes, W. P. (1995). A salvo model of warships in missile combat used to evaluate their staying power. *Naval Research Logistics*, 42(2), 267–289.
-- Washburn, A., & Kress, M. (2009). *Combat Modeling*. Springer (International Series in Operations Research & Management Science, Vol. 134). https://doi.org/10.1007/978-1-4419-0790-5
-- Saltelli, A., Annoni, P., Azzini, I., Campolongo, F., Ratto, M., & Tarantola, S. (2010). Variance based sensitivity analysis of model output. Design and estimator for the total sensitivity index. *Computer Physics Communications*, 181(2), 259–270. https://doi.org/10.1016/j.cpc.2009.09.018
-- Perla, P. P. (1990). *The Art of Wargaming: A Guide for Professionals and Hobbyists*. Naval Institute Press.
+- Lanchester, F. W. (1916). *Aircraft in Warfare: The Dawn of the Fourth Arm*. Constable and Company. — *Why here:* Origin of the square- and linear-law attrition equations in `lanchester.py`.
+- Hughes, W. P. (1995). A salvo model of warships in missile combat used to evaluate their staying power. *Naval Research Logistics*, 42(2), 267–289. — *Why here:* The salvo model of missile combat implemented in `salvo.py`.
+- Washburn, A., & Kress, M. (2009). *Combat Modeling*. Springer (International Series in Operations Research & Management Science, Vol. 134). https://doi.org/10.1007/978-1-4419-0790-5 — *Why here:* Standard text on deterministic and stochastic combat models, the basis of the Monte Carlo battles in `stochastic.py`.
+- Saltelli, A., Annoni, P., Azzini, I., Campolongo, F., Ratto, M., & Tarantola, S. (2010). Variance based sensitivity analysis of model output. Design and estimator for the total sensitivity index. *Computer Physics Communications*, 181(2), 259–270. https://doi.org/10.1016/j.cpc.2009.09.018 — *Why here:* The Sobol total-effect estimator used in `sensitivity.py` to rank which inputs drive outcomes.
+- Perla, P. P. (1990). *The Art of Wargaming: A Guide for Professionals and Hobbyists*. Naval Institute Press. — *Why here:* Foundational text on designing and analysing wargames; frames how the simulation results should support, not replace, human play.
 
 ## Citation and license
 
