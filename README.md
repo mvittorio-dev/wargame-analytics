@@ -2,7 +2,7 @@
 
 **An open, teachable analytics sandbox for wargaming and campaign analysis: Lanchester and stochastic attrition, the Hughes salvo model, Latin-hypercube experiments, ML surrogate models and Sobol global sensitivity analysis.**
 
-![CI](https://github.com/micvittorio-unh/wargame-analytics/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/mvittorio-dev/wargame-analytics/actions/workflows/ci.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
 ![demo](docs/figures/wargame_analytics.png)
@@ -67,4 +67,4 @@ This is an **educational and analytical** toolkit built on textbook, unclassifie
 See [`CITATION.cff`](CITATION.cff). MIT-licensed.
 
 ---
-Developed by **Michele Vittorio**, Center for Analytics, University of New Haven.
+Developed by **Michele Vittorio**.

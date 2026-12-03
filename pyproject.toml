@@ -26,7 +26,7 @@ geo = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/micvittorio-unh/wargame-analytics"
+Homepage = "https://github.com/mvittorio-dev/wargame-analytics"
 
 [tool.setuptools.packages.find]
 where = ["src"]
