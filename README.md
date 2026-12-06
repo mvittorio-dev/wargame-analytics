@@ -58,7 +58,7 @@ This is an educational and analytical toolkit built on textbook, unclassified, a
 
 - Lanchester, F. W. (1916). *Aircraft in Warfare: The Dawn of the Fourth Arm*. Constable and Company.
   Origin of the square- and linear-law attrition equations in `lanchester.py`.
-- Hughes, W. P. (1995). A salvo model of warships in missile combat used to evaluate their staying power. *Naval Research Logistics*, 42(2), 267–289.
+- Hughes, W. P. (1995). A salvo model of warships in missile combat used to evaluate their staying power. *Naval Research Logistics*, 42(2), 267–289. https://doi.org/10.1002/1520-6750(199503)42:2<267::AID-NAV3220420209>3.0.CO;2-Y
   The salvo model of missile combat implemented in `salvo.py`.
 - Washburn, A., & Kress, M. (2009). *Combat Modeling*. Springer (International Series in Operations Research & Management Science, Vol. 134). https://doi.org/10.1007/978-1-4419-0790-5
   Standard text on deterministic and stochastic combat models, the basis of the Monte Carlo battles in `stochastic.py`.
