@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "wargame-analytics"
 version = "0.1.0"
-description = "Open wargaming analytics sandbox: Lanchester and stochastic combat models, Monte Carlo campaign analysis, ML surrogates and global sensitivity analysis"
+description = "Wargaming analytics sandbox: Lanchester and stochastic attrition, salvo model, Monte Carlo experiments, ML surrogates and Sobol sensitivity analysis"
 readme = "README.md"
 license = {text = "MIT"}
 authors = [{name = "Michele Vittorio"}]
