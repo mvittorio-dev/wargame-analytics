@@ -54,6 +54,10 @@ python examples/demo.py
 
 This is an educational and analytical toolkit built on textbook, unclassified, abstract models. It contains no real order-of-battle data or weapons performance parameters, and all values in the examples are illustrative.
 
+## Learning with this repo
+
+If you are studying combat modelling or running wargames, this repo doubles as a course module: Lanchester laws from first principles, why chance matters, the salvo model's tipping points, and experiments with surrogates and Sobol sensitivity. The questions and exercises are in [LEARNING.md](LEARNING.md), with answer sketches you can open after trying them. Corrections and better answers are welcome.
+
 ## References
 
 - Lanchester, F. W. (1916). *Aircraft in Warfare: The Dawn of the Fourth Arm*. Constable and Company.
